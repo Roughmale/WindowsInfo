@@ -17,4 +17,4 @@
 
 ## 说明
 
-本仓库仅作发布通道（README + update.json），源码不公开。
+本仓库仅作发布通道（README + update.json）。
