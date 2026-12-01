@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.18",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.18/WindowsInfo.exe",
-    "sha256":  "04d8557407e9748b7bc19d04b1760e80157b809c77a1674fb97de4f7299c731e",
-    "notes":  "修正 AMD 处理器温度显示错误：Ryzen 移动版待机被显示成 107 度，实际约 58 度。原因是 SMN 温度寄存器在 CUR_TEMP_RANGE_SEL=1 时为负量程（-49 度起），此前漏减；现改为按 CPU 家族分派解码。另修复驱动服务被系统禁用时加载失败的问题（自动删除并重建服务），避免温度、硬盘等传感器数据整体缺失。"
+    "version":  "1.1.19",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.19/WindowsInfo.exe",
+    "sha256":  "7a1b3f9adfc455ceb6644129824b5a7384698fd55770410e634ea4a4ca0d0b09",
+    "notes":  "窗口位置不再限制在屏幕内：可以拖到边缘之外，只在屏内保留 60 像素，想贴边或半隐藏都行（托盘/设置里的“默认位置”仍可一键找回）。进度条与前面的百分比竖向对齐：改为按文字的大写字母带居中，改字号也保持一致。"
 }
