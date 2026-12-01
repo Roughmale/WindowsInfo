@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.9",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.9/WindowsInfo.exe",
-    "sha256":  "17b47f905f804233401ca34b4deade0b1dc2d1b9551f12294449eb3cba60f00b",
-    "notes":  "取消“隐藏任务栏窗口”选项：窗口固定为工具窗口，启动后只出现在托盘，不再占用任务栏"
+    "version":  "1.1.10",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.10/WindowsInfo.exe",
+    "sha256":  "0afd361ba43fc0cca702d4a88e90270a5cfb4f41a77b4ba99f02d46e0e353979",
+    "notes":  ""
 }
