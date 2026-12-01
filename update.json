@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.22",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.22/WindowsInfo.exe",
-    "sha256":  "08afc6a046f27d8c6656c63649e2045d0cbf168d51a068a614519bb0fbac54b6",
-    "notes":  "右键菜单里的版本头改为 WinsInfo；英文界面下选项设置等菜单项不再残留中文（补全翻译表，含关于框说明）"
+    "version":  "1.1.23",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.23/WindowsInfo.exe",
+    "sha256":  "429a51e5d18a0a58d76144ca0e4a0b7b5d4856bedd588ac9fca07c47e48d967c",
+    "notes":  "修复: 更新下载写盘校验/退出时驱动卸载竞态/热键被占用仍隐藏托盘/网络速率按网卡计算/WMI 温度缓存/导出报告带温度/字体与隐藏项设置改为 ASCII 键/设置窗口字体泄漏"
 }
