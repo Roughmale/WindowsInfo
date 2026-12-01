@@ -2,5 +2,5 @@
     "version":  "1.1.10",
     "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.10/WindowsInfo.exe",
     "sha256":  "0afd361ba43fc0cca702d4a88e90270a5cfb4f41a77b4ba99f02d46e0e353979",
-    "notes":  ""
+    "notes":  "删除菜单中的“刷新磁盘”“刷新信息”两项：静态信息本就每 15 秒自动重读，动态数据每秒现读，这两个按钮是重复操作。"
 }
