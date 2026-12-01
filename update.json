@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.8",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.8/WindowsInfo.exe",
-    "sha256":  "8969463c791256e3b7ce7a8c0143800f6333c0844f22fdd5cba7366a89ba4496",
-    "notes":  "开机启动改用计划任务（管理员权限静默启动）：Windows 不会自动启动需要提权的注册表启动项，这是之前开机不启动的原因；旧注册表项首次启动自动迁移"
+    "version":  "1.1.9",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.9/WindowsInfo.exe",
+    "sha256":  "17b47f905f804233401ca34b4deade0b1dc2d1b9551f12294449eb3cba60f00b",
+    "notes":  "取消“隐藏任务栏窗口”选项：窗口固定为工具窗口，启动后只出现在托盘，不再占用任务栏"
 }
