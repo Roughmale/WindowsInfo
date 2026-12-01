@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.23",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.23/WindowsInfo.exe",
-    "sha256":  "429a51e5d18a0a58d76144ca0e4a0b7b5d4856bedd588ac9fca07c47e48d967c",
-    "notes":  "修复: 更新下载写盘校验/退出时驱动卸载竞态/热键被占用仍隐藏托盘/网络速率按网卡计算/WMI 温度缓存/导出报告带温度/字体与隐藏项设置改为 ASCII 键/设置窗口字体泄漏"
+    "version":  "1.1.24",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.24/WindowsInfo.exe",
+    "sha256":  "c31daeb6e84a085a235964d552d56bcb2527d842f1776d2cebbe41882b7b98c8",
+    "notes":  "适配 125%/150% 高分屏缩放: 面板、进度条、三个对话框按系统 DPI 放大, 100% 缩放下界面不变"
 }
