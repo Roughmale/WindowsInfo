@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.14",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.14/WindowsInfo.exe",
-    "sha256":  "d00548bc25ba0595a5fee5ff78021432a9e6d111e1e63bcd8e0ff28c9c55adf8",
-    "notes":  "CPU 温度改为内嵌 WinRing0 驱动直读 MSR，随负载实时变化；磁盘温度直读 NVMe 健康日志页 / ATA SMART，每 5 秒刷新；温度文字与利用率同色，每次重绘现取；删除托盘菜单里的刷新信息项（各项数据本就会自动更新）。"
+    "version":  "1.1.15",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.15/WindowsInfo.exe",
+    "sha256":  "69aed1bfce0b00ff540a9f22ca156fd55ec257a6438c9b10d39515351f370e0a",
+    "notes":  "修正 SATA 硬盘温度显示 79 度且不动的问题：改为按总线类型分流，SATA 读 SMART 属性 194、NVMe 读健康日志页，并去掉会返回垃圾值的温度描述符兜底。"
 }
