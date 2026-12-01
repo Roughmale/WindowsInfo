@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.10",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.10/WindowsInfo.exe",
-    "sha256":  "0afd361ba43fc0cca702d4a88e90270a5cfb4f41a77b4ba99f02d46e0e353979",
-    "notes":  "删除菜单中的“刷新磁盘”“刷新信息”两项：静态信息本就每 15 秒自动重读，动态数据每秒现读，这两个按钮是重复操作。"
+    "version":  "1.1.14",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.14/WindowsInfo.exe",
+    "sha256":  "d00548bc25ba0595a5fee5ff78021432a9e6d111e1e63bcd8e0ff28c9c55adf8",
+    "notes":  "CPU 温度改为内嵌 WinRing0 驱动直读 MSR，随负载实时变化；磁盘温度直读 NVMe 健康日志页 / ATA SMART，每 5 秒刷新；温度文字与利用率同色，每次重绘现取；删除托盘菜单里的刷新信息项（各项数据本就会自动更新）。"
 }
