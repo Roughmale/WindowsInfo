@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.19",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.19/WindowsInfo.exe",
-    "sha256":  "7a1b3f9adfc455ceb6644129824b5a7384698fd55770410e634ea4a4ca0d0b09",
-    "notes":  "窗口位置不再限制在屏幕内：可以拖到边缘之外，只在屏内保留 60 像素，想贴边或半隐藏都行（托盘/设置里的“默认位置”仍可一键找回）。进度条与前面的百分比竖向对齐：改为按文字的大写字母带居中，改字号也保持一致。"
+    "version":  "1.1.21",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.21/WindowsInfo.exe",
+    "sha256":  "748aeabd50673decd12338de1080e04914c6c3e569270a0e0aa81bce315c505e",
+    "notes":  "右键菜单改为贴着鼠标位置弹出；重置设置移入选项设置窗体且只确认一次；新增小工具子菜单（复制信息 / 导出报告 / 定时关机含自定义时间）；菜单与对话框全部置顶显示"
 }
