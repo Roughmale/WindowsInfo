@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.25",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.25/WindowsInfo.exe",
-    "sha256":  "6e7e7ac403266e5875775438a578e3692276957b858c07d525f756f4cc946e5b",
-    "notes":  "设置里可选按系统 DPI 缩放, 默认沿用 96 DPI 固定像素"
+    "version":  "1.1.26",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.26/WindowsInfo.exe",
+    "sha256":  "ee3107fad298ccbda674888b5548c30a4d73c622395c7c66cc44c66cbc822b94",
+    "notes":  "去掉 图形显示 行末尾多余的 DPI 百分比"
 }
