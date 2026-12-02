@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.27",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.27/WindowsInfo.exe",
-    "sha256":  "9a4af162b27061266c71d8044c087322eec6d106464b4bd220abde993989edd1",
-    "notes":  "进度条改深绿 RGB(15,123,15)，三根条起点对齐且不再随数字位数左右抖动"
+    "version":  "1.1.28",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.28/WindowsInfo.exe",
+    "sha256":  "805d1c9440ad64664aee417ed0eac5ad2bb22a85418637ebf91751ac6a4d13df",
+    "notes":  "条形行版式重排：说明文字白字、百分比黄字左对齐、三根进度条同列"
 }
