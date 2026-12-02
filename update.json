@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.26",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.26/WindowsInfo.exe",
-    "sha256":  "ee3107fad298ccbda674888b5548c30a4d73c622395c7c66cc44c66cbc822b94",
-    "notes":  "去掉 图形显示 行末尾多余的 DPI 百分比"
+    "version":  "1.1.27",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.27/WindowsInfo.exe",
+    "sha256":  "9a4af162b27061266c71d8044c087322eec6d106464b4bd220abde993989edd1",
+    "notes":  "进度条改深绿 RGB(15,123,15)，三根条起点对齐且不再随数字位数左右抖动"
 }
