@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.29",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.29/WindowsInfo.exe",
-    "sha256":  "274784c4379a456be0d38953c285bb21cc178d737a7004e32152f290220b0d1e",
-    "notes":  "修复打开远程控制/远程桌面后，面板自己跳回右上角的问题（分辨率变化不再清除手动位置）"
+    "version":  "1.1.30",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.30/WindowsInfo.exe",
+    "sha256":  "ed5c74e6df45705a981a366fe4a8acb9446ca4239f879b4239ef71b7c9440915",
+    "notes":  "修复远控机器开机时分辨率变小，面板位置被永久挤到左上角的问题（位置不再被屏幕边缘夹取覆盖）"
 }
