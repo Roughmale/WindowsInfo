@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.31",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.31/WindowsInfo.exe",
-    "sha256":  "aae1e6983265367bd27fb7df2efc25373a5d9993ec3568a89c16aceb0fca1206",
-    "notes":  "位置改为按屏幕边距记录, 远控改分辨率/缩放不再跑位; 方向键移动步长改 10 像素, 按住 Ctrl 为 1 像素微调"
+    "version":  "1.1.32",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.32/WindowsInfo.exe",
+    "sha256":  "36f01d69615c50fdd7837396ea5b62bd4453d8edb3b8d461a31795cad8c67857",
+    "notes":  "设置窗口加 Ctrl+1像素微调提示; CPU使用率获取方式区块整体下移, 窗口加高"
 }
