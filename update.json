@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.32",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.32/WindowsInfo.exe",
-    "sha256":  "36f01d69615c50fdd7837396ea5b62bd4453d8edb3b8d461a31795cad8c67857",
-    "notes":  "设置窗口加 Ctrl+1像素微调提示; CPU使用率获取方式区块整体下移, 窗口加高"
+    "version":  "1.1.33",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.33/WindowsInfo.exe",
+    "sha256":  "f7f7e8616e6851f9ea6770276971efc3ec964a3fe9c1e7adeeaecf8745163451",
+    "notes":  "位置距离改为逻辑96DPI单位, 远控切换分辨率与缩放比例时面板位置不再变动"
 }
