@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.30",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.30/WindowsInfo.exe",
-    "sha256":  "ed5c74e6df45705a981a366fe4a8acb9446ca4239f879b4239ef71b7c9440915",
-    "notes":  "修复远控机器开机时分辨率变小，面板位置被永久挤到左上角的问题（位置不再被屏幕边缘夹取覆盖）"
+    "version":  "1.1.31",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.31/WindowsInfo.exe",
+    "sha256":  "aae1e6983265367bd27fb7df2efc25373a5d9993ec3568a89c16aceb0fca1206",
+    "notes":  "位置改为按屏幕边距记录, 远控改分辨率/缩放不再跑位; 方向键移动步长改 10 像素, 按住 Ctrl 为 1 像素微调"
 }
