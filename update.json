@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.33",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.33/WindowsInfo.exe",
-    "sha256":  "f7f7e8616e6851f9ea6770276971efc3ec964a3fe9c1e7adeeaecf8745163451",
-    "notes":  "位置距离改为逻辑96DPI单位, 远控切换分辨率与缩放比例时面板位置不再变动"
+    "version":  "1.1.34",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.34/WindowsInfo.exe",
+    "sha256":  "6a8b2c474397a1e95890acddbd79b9b216790ceb39657b6aae2a4ade6fb14a1f",
+    "notes":  "新增微信风格截图：热键（默认 Ctrl+Alt+A，可在设置里点击按钮重新捕捉自定义并立即生效）冻结屏幕后框选，支持移动/缩放选区、放大镜、矩形/椭圆/箭头/画笔/文字/马赛克标注、撤销、保存 PNG/BMP、钉在桌面、复制到剪贴板；修复设置窗底部按钮被标题栏遮挡"
 }
