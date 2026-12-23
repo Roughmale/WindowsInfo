@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.34",
-    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.34/WindowsInfo.exe",
-    "sha256":  "6a8b2c474397a1e95890acddbd79b9b216790ceb39657b6aae2a4ade6fb14a1f",
-    "notes":  "新增微信风格截图：热键（默认 Ctrl+Alt+A，可在设置里点击按钮重新捕捉自定义并立即生效）冻结屏幕后框选，支持移动/缩放选区、放大镜、矩形/椭圆/箭头/画笔/文字/马赛克标注、撤销、保存 PNG/BMP、钉在桌面、复制到剪贴板；修复设置窗底部按钮被标题栏遮挡"
+    "version":  "1.1.35",
+    "url":  "https://github.com/Roughmale/WindowsInfo/releases/download/v1.1.35/WindowsInfo.exe",
+    "sha256":  "d8c2946cf7994aff2087468fe49ab2e15905e03b9856cd7d5b1f8b925ffb1eae",
+    "notes":  "Screenshot: double-click inside the selected area to copy the image to the clipboard and close the tool, the same as clicking the green check button."
 }
